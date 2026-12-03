@@ -1,0 +1,3 @@
+model: AgeMem-RL100
+base_url: http://127.0.0.1:8164/v1
+api_key_env: VLLM_LOCAL_API_KEY

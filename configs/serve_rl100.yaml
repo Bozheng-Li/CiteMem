@@ -1,0 +1,6 @@
+model_yaml: model_rl100_local.yaml
+base_yaml: model_local.yaml
+adapter: ../../result/hotpotqa_paper_params_20261122/checkpoints/Trinity-RFT-AgeMem/agemem-hotpotqa-train/global_step_100/actor/lora_adapter
+max_model_len: 40960
+max_lora_rank: 32
+gpu_memory_utilization: 0.76

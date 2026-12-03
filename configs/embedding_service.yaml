@@ -1,0 +1,8 @@
+model_yaml: model_local.yaml
+weights: ../../model/Qwen3-Embedding-0.6B
+weights_file: model.safetensors
+weights_sha256: 0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd
+max_input_tokens: 8192
+max_batch: 16
+max_padded_tokens: 8192
+max_request_bytes: 4194304

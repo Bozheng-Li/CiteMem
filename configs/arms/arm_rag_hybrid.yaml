@@ -1,0 +1,3 @@
+arms: [rag_hybrid]
+writer: archive
+evidence_tokens: 4096

@@ -1,0 +1,10 @@
+upstream: configs/agemem_2gpu.yaml
+workflow: CiteMemReadWorkflow
+repeat_times: 8
+kl_coef: 0.1
+rank: 32
+alpha: 32
+temperature: 0.6
+max_prompt_tokens: 8192
+max_response_tokens: 2048
+sessions: [16, 32]

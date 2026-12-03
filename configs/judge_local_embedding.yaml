@@ -1,0 +1,13 @@
+version: 2
+models:
+  main:
+    model_path: ../../model/Qwen2.5-7B-Instruct
+  metrics_tokenizer:
+    model_path: ../../model/Qwen2.5-7B-Instruct
+  chat:
+    profile: ../../configs/models/deepseek.yaml
+  embedding:
+    model: Qwen3-Embedding-0.6B-256d-local
+    base_url: http://127.0.0.1:8163/v1
+    api_key_env: LOCAL_EMBEDDING_API_KEY
+    dimensions: 256

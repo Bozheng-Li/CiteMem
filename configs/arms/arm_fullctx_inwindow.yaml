@@ -1,0 +1,3 @@
+arms: [fullctx_inwindow]
+writer: archive
+conditions: [16K, 32K]

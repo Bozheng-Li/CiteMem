@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.testdeps/
+.wheelhouse/
+.*.tgz
+runs/
+verification/
+
+# User-requested Git scope: core source and runtime configuration only
+*.md
+*.markdown
+configs/splits/
+configs/model_local_8126.yaml
+configs/model_local_8128.yaml
+configs/profiles/local_chat_8126.yaml
+configs/profiles/local_chat_8128.yaml
+tests/

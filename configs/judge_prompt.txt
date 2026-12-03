@@ -1,0 +1,15 @@
+You are an expert judge evaluating the correctness of answers to questions.
+Given the following information:
+- Question: [QUESTION]
+- Ground-truth Answer: [GROUND_TRUTH]
+- Agent’s Answer: [AGENT_ANSWER]
+
+Please evaluate the generated answer on a scale of 0.0 to 1.0:
+- 1.0: Perfect match or equivalent correct answer
+- 0.8–0.9: Mostly correct with minor differences
+- 0.6–0.7: Partially correct or close approximation
+- 0.4–0.5: Some correct elements but significant errors
+- 0.2–0.3: Mostly incorrect with few correct elements
+- 0.0–0.1: Completely incorrect or irrelevant
+
+Respond with only a number between 0.0 and 1.0 (e.g., "0.85").
